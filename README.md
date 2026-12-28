@@ -2,7 +2,7 @@
 
 **Production Support Developer at FNZ** · Brno, Czech Republic
 
-[Portfolio](https://adam-dalibor-jurcik.peppynutmeg3.chatgpt.site/) · [CV (PDF)](https://adam-dalibor-jurcik.peppynutmeg3.chatgpt.site/Adam-Dalibor-Jurcik-CV.pdf)
+[Portfolio](https://cv.adjcode.dev) · [CV (PDF)](https://cv.adjcode.dev/Adam-Dalibor-Jurcik-CV.pdf)
 
 ## 💫 About Me
 
@@ -85,9 +85,9 @@ Here on GitHub, I share university coursework, websites, small projects I build 
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hermelin13&theme=github)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hermelin13&theme=transparent)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Hermelin13&theme=shadow_blue)
+![GitHub Streak](https://streak-stats.demolab.com?user=Hermelin13&theme=transparent)
 
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hermelin13&theme=github)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hermelin13&theme=transparent)
 
