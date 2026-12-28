@@ -90,4 +90,3 @@ Here on GitHub, I share university coursework, websites, small projects I build 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Hermelin13&theme=transparent)
 
 ![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hermelin13&theme=transparent)
-
