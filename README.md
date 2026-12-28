@@ -85,9 +85,9 @@ Here on GitHub, I share university coursework, websites, small projects I build 
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Hermelin13&show_icons=true&theme=shadow_blue&cache_seconds=86400)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hermelin13&theme=github)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Hermelin13&theme=shadow_blue)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hermelin13&layout=compact&theme=shadow_blue)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hermelin13&theme=github)
 
